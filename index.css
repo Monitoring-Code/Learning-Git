@@ -10,3 +10,14 @@ p {
     font-size: 20px;
     letter-spacing: 2px;
 }
+
+#header {
+    background: blue;
+    width: 50%;
+    margin: auto;
+    padding: 10px 20px;
+    color: white;
+    font-size: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
