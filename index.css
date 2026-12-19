@@ -33,3 +33,14 @@ p {
 .title img {
     width: 80px;
 }
+
+#footer {
+    width: 60%;
+    margin: auto;
+    background: blue;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
